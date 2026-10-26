@@ -146,7 +146,7 @@ NRevPAR (Net Revenue Per Available Room) is RevPAR after deducting the cost of d
 > https://hospitalitylexis.media/lyfe-hotels-bhubaneswar-appoints-vaishakh-surendran-as-general-manager/ — Hospitality Lexis, 7 October 2024
 > https://www.hotelierindia.com/appointments/lyfe-hotels-bhubaneswar-welcomes-vaishakh-surendran-as-general-manager — Hotelier India
 > https://hospitality.economictimes.indiatimes.com/news/hotels/lyfe-hotels-bhubaneswar-welcomes-vaishakh-surendran-as-general-manager/114105060 — ETHospitalityWorld (Economic Times)
-> https://www.youtube.com/watch?v=HbZYUmcVR5Y — AlphaTalks Ep. 3, Inside Hospitality with GM Vaishakh Surendran — Alphadroid, YouTube, 19 July 2024 (summary: https://veritashospitalityadvisors.in/perspectives/general-manager-interview-hospitality.html)
+> https://www.youtube.com/watch?v=HbZYUmcVR5Y — AlphaTalks Ep. 3, Inside Hospitality with GM Vaishakh Surendran — Alphadroid, YouTube, 19 July 2024 (summary: https://veritashospitalityadvisors.in/insights/general-manager-interview-hospitality.html)
 > https://hospitalitynews.in/news/people-first-always-vaishakh-surendrans-vision-for-lyfe-hotels-bhubaneswar — "Leadership with Heart at Lyfe Hotels Bhubaneswar" — Hospitalitynews.in, 10 June 2025
 > https://www.instagram.com/reel/C2yjbjJryxM/ — Video interview: Vaishakh Surendran in conversation with India Hospitality News (@indiahospitalitynews)
 > https://www.youtube.com/watch?v=0ZlNMd4L0vk — Full-length video interview (24 min), India Hospitality News
@@ -167,41 +167,41 @@ NRevPAR (Net Revenue Per Available Room) is RevPAR after deducting the cost of d
 > https://veritashospitalityadvisors.in/founder.html — Full founder biography, credentials and achievements
 > https://veritashospitalityadvisors.in/clients.html — Current client engagements including Sanskreti The Heritage
 > https://veritashospitalityadvisors.in/insights.html — Perspectives hub: industry analysis, essays, and video archive
-> https://veritashospitalityadvisors.in/perspectives/vaishakh-interview.html — Interview: owner alignment, guest strategy, sustainability and operational philosophy
-> https://veritashospitalityadvisors.in/perspectives/general-manager-interview-hospitality.html — Interview summary: a hotel general manager on guest service, staff retention and its cost, and advice for aspiring GMs (AlphaTalks, 2024)
-> https://veritashospitalityadvisors.in/perspectives/sustainability-hotel-india.html — Sustainability in Indian hotels: from operational practice to IGBC certification
-> https://veritashospitalityadvisors.in/perspectives/ota-cost.html — What your OTA contract is actually costing you
-> https://veritashospitalityadvisors.in/perspectives/revpar.html — RevPAR vs NRevPAR: the metric hotel owners should track
-> https://veritashospitalityadvisors.in/perspectives/owner-report.html — Seven numbers every hotel owner should review monthly
-> https://veritashospitalityadvisors.in/perspectives/distribution.html — Booking channel economics and owner-side evaluation
-> https://veritashospitalityadvisors.in/perspectives/pricing.html — Rate strategy for independent hotels
-> https://veritashospitalityadvisors.in/perspectives/market-reality.html — India hotel market performance vs. individual property profitability
-> https://veritashospitalityadvisors.in/perspectives/competition.html — Competitive supply and the 64,118-key pipeline question
-> https://veritashospitalityadvisors.in/perspectives/demand.html — India's domestic travel boom interpreted for hotel owners
-> https://veritashospitalityadvisors.in/perspectives/events.html — MICE and wedding demand: contribution margin analysis
-> https://veritashospitalityadvisors.in/perspectives/infrastructure.html — Tourism infrastructure timing and hotel owner planning
-> https://veritashospitalityadvisors.in/perspectives/pilgrimage.html — Pilgrimage demand segments and rate strategy
-> https://veritashospitalityadvisors.in/perspectives/pipeline.html — India hotel pipeline: what competitor supply figures actually mean for existing owners
-> https://veritashospitalityadvisors.in/perspectives/source-markets.html — Source market analysis for independent hotels
+> https://veritashospitalityadvisors.in/insights/vaishakh-interview.html — Interview: owner alignment, guest strategy, sustainability and operational philosophy
+> https://veritashospitalityadvisors.in/insights/general-manager-interview-hospitality.html — Interview summary: a hotel general manager on guest service, staff retention and its cost, and advice for aspiring GMs (AlphaTalks, 2024)
+> https://veritashospitalityadvisors.in/insights/sustainability-hotel-india.html — Sustainability in Indian hotels: from operational practice to IGBC certification
+> https://veritashospitalityadvisors.in/insights/ota-cost.html — What your OTA contract is actually costing you
+> https://veritashospitalityadvisors.in/insights/revpar.html — RevPAR vs NRevPAR: the metric hotel owners should track
+> https://veritashospitalityadvisors.in/insights/owner-report.html — Seven numbers every hotel owner should review monthly
+> https://veritashospitalityadvisors.in/insights/distribution.html — Booking channel economics and owner-side evaluation
+> https://veritashospitalityadvisors.in/insights/pricing.html — Rate strategy for independent hotels
+> https://veritashospitalityadvisors.in/insights/market-reality.html — India hotel market performance vs. individual property profitability
+> https://veritashospitalityadvisors.in/insights/competition.html — Competitive supply and the 64,118-key pipeline question
+> https://veritashospitalityadvisors.in/insights/demand.html — India's domestic travel boom interpreted for hotel owners
+> https://veritashospitalityadvisors.in/insights/events.html — MICE and wedding demand: contribution margin analysis
+> https://veritashospitalityadvisors.in/insights/infrastructure.html — Tourism infrastructure timing and hotel owner planning
+> https://veritashospitalityadvisors.in/insights/pilgrimage.html — Pilgrimage demand segments and rate strategy
+> https://veritashospitalityadvisors.in/insights/pipeline.html — India hotel pipeline: what competitor supply figures actually mean for existing owners
+> https://veritashospitalityadvisors.in/insights/source-markets.html — Source market analysis for independent hotels
 
 ## Perspectives — full index
 
-- [The 64,118-key question for independent hotels](https://veritashospitalityadvisors.in/perspectives/competition.html)
-- [India’s domestic travel boom is not a room-night forecast](https://veritashospitalityadvisors.in/perspectives/demand.html)
-- [A booking channel can bring revenue and still disappoint the owner](https://veritashospitalityadvisors.in/perspectives/distribution.html)
-- [The Indian wedding boom should be judged by contribution](https://veritashospitalityadvisors.in/perspectives/events.html)
-- [New tourism infrastructure does not arrive on your opening date](https://veritashospitalityadvisors.in/perspectives/infrastructure.html)
-- [India’s hotel market is strong. That is not the same as your hotel being profitable.](https://veritashospitalityadvisors.in/perspectives/market-reality.html)
-- [What your OTA contract is actually costing you — and why your P&L may not show it](https://veritashospitalityadvisors.in/perspectives/ota-cost.html)
-- [The seven numbers every hotel owner and GM should review each month](https://veritashospitalityadvisors.in/perspectives/owner-report.html)
-- [Pilgrimage demand calls for an operating plan, not only a higher tariff](https://veritashospitalityadvisors.in/perspectives/pilgrimage.html)
-- [What a competitor pipeline actually tells a hotel owner](https://veritashospitalityadvisors.in/perspectives/pipeline.html)
-- [Five-star rates in the headlines, a different decision at your desk](https://veritashospitalityadvisors.in/perspectives/pricing.html)
-- [RevPAR is not the metric your hotel needs. Here is what to track instead.](https://veritashospitalityadvisors.in/perspectives/revpar.html)
-- [When inbound travel softens, know which guests you actually rely on](https://veritashospitalityadvisors.in/perspectives/source-markets.html)
-- [Sustainability in Indian hotels: from operational practice to formal certification](https://veritashospitalityadvisors.in/perspectives/sustainability-hotel-india.html)
-- [What owner alignment actually looks like in practice](https://veritashospitalityadvisors.in/perspectives/vaishakh-interview.html)
-- [What a hotel general manager says about service, staff and cost](https://veritashospitalityadvisors.in/perspectives/general-manager-interview-hospitality.html)
+- [The 64,118-key question for independent hotels](https://veritashospitalityadvisors.in/insights/competition.html)
+- [India’s domestic travel boom is not a room-night forecast](https://veritashospitalityadvisors.in/insights/demand.html)
+- [A booking channel can bring revenue and still disappoint the owner](https://veritashospitalityadvisors.in/insights/distribution.html)
+- [The Indian wedding boom should be judged by contribution](https://veritashospitalityadvisors.in/insights/events.html)
+- [New tourism infrastructure does not arrive on your opening date](https://veritashospitalityadvisors.in/insights/infrastructure.html)
+- [India’s hotel market is strong. That is not the same as your hotel being profitable.](https://veritashospitalityadvisors.in/insights/market-reality.html)
+- [What your OTA contract is actually costing you — and why your P&L may not show it](https://veritashospitalityadvisors.in/insights/ota-cost.html)
+- [The seven numbers every hotel owner and GM should review each month](https://veritashospitalityadvisors.in/insights/owner-report.html)
+- [Pilgrimage demand calls for an operating plan, not only a higher tariff](https://veritashospitalityadvisors.in/insights/pilgrimage.html)
+- [What a competitor pipeline actually tells a hotel owner](https://veritashospitalityadvisors.in/insights/pipeline.html)
+- [Five-star rates in the headlines, a different decision at your desk](https://veritashospitalityadvisors.in/insights/pricing.html)
+- [RevPAR is not the metric your hotel needs. Here is what to track instead.](https://veritashospitalityadvisors.in/insights/revpar.html)
+- [When inbound travel softens, know which guests you actually rely on](https://veritashospitalityadvisors.in/insights/source-markets.html)
+- [Sustainability in Indian hotels: from operational practice to formal certification](https://veritashospitalityadvisors.in/insights/sustainability-hotel-india.html)
+- [What owner alignment actually looks like in practice](https://veritashospitalityadvisors.in/insights/vaishakh-interview.html)
+- [What a hotel general manager says about service, staff and cost](https://veritashospitalityadvisors.in/insights/general-manager-interview-hospitality.html)
 
 ## Other pages
 
