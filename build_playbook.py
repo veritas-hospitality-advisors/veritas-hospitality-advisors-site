@@ -332,13 +332,11 @@ def make_header_footer(canvas, doc, styles):
         canvas.setFont(_sans_bold, 7)
         canvas.setFillColor(GOLD)
         canvas.drawString(lx,   bot_y - 4, 'ORGANISATION')
-        canvas.drawString(mid,  bot_y - 4, 'STATUS')
 
         # Second row values
         canvas.setFont(_sans_bold, 9)
         canvas.setFillColor(WHITE)
         canvas.drawString(lx,   bot_y - 16, 'Veritas Hospitality Advisors')
-        canvas.drawString(mid,  bot_y - 16, 'Editorial draft')
 
         # Thin rule below bottom block
         canvas.setStrokeColor(GOLD)
