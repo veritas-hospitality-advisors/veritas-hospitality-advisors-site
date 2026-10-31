@@ -519,3 +519,9 @@ This was wrong/outdated by 10 Oct 2026 — Vaishakh confirmed he's keeping the .
 - Footer simplified across **all 26 pages** (10 root + 15 perspectives + diagnostic): removed links/buttons duplicating the main nav. See the updated "Footer" section above for the current markup — it supersedes the old flat-footer block that had drifted stale in this file (the real footer has been `<footer class="vfooter">`, a 3-column layout, for some time; this file hadn't been updated to say so). Commit 92d1ab7.
 - Both commits local only, signed Viv per the git-attribution rule above. Not yet pushed — Viv to push per the "How to push changes live" section.
 - Tracked in `Veritas-Content-Changes-Tracker.xlsx` (private engagement folder), Content Changes row 17.
+
+**HubSpot tracking code (added 31 Oct 2026, owner's instruction)**
+- Portal `443845246` (APAC, `js-ap1.hs-scripts.com`). It is NOT in the page `<head>`: `consent.js` (`loadHubSpot()`) adds the script only after the visitor accepts analytics, never on a local preview, and clears `hubspotutk`, `__hstc`, `__hssc`, `__hssrc` on decline or withdrawal (a loaded script keeps running until the next page load). `consent.js` is now `?v=20261031` on all 29 pages.
+- `build_csp.py` allows `*.hs-scripts.com`, `*.hs-analytics.net`, `*.hs-banner.com`, `*.hscollectedforms.net` (script-src), `*.hubspot.com`, `*.hubapi.com` (connect-src, img-src) and the CSP-Report-Only header in `_headers` was regenerated (inline script hashes unchanged). Check the live console for any missing HubSpot host before enforcing the policy.
+- Open: the Privacy Policy cookie section (`legal.html#cookies`) and the banner text say analytics only and no marketing cookies; neither names HubSpot yet. The portal is the client's own (confirmed by Viv, 31 Oct 2026), so visitor data goes to his account. Update the policy wording to name HubSpot before this goes live.
+- Not committed, not deployed.

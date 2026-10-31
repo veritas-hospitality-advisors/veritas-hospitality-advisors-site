@@ -1,4 +1,4 @@
-/* Veritas Hospitality Advisors: cookie consent for analytics (Google Analytics and Clarity). Buttons: Essential only / Accept all, same prominence.
+/* Veritas Hospitality Advisors: cookie consent for analytics (Google Analytics, Clarity and HubSpot tracking). Buttons: Essential only / Accept all, same prominence.
    The Google tag is in every page's <head> in a consent-denied state (Google Consent Mode). Clicking "Accept" switches analytics_storage to granted.
    Declining, or not choosing, sets no analytics cookies.
    The choice is stored in this browser (localStorage key "veritas_consent") and can be changed from the Privacy Policy page. */
@@ -19,11 +19,25 @@
     try { localStorage.setItem(KEY, JSON.stringify({ choice: choice, date: new Date().toISOString() })); } catch (e) {}
   }
 
+  // HubSpot tracking code (portal 443845246), supplied by the owner on 31 Oct 2026. Loaded only after the visitor accepts analytics, never from a local preview.
+  function loadHubSpot() {
+    if (window.__veritasHSLoaded) return;
+    window.__veritasHSLoaded = true;
+    var s = document.createElement('script');
+    s.type = 'text/javascript';
+    s.id = 'hs-script-loader';
+    s.async = true;
+    s.defer = true;
+    s.src = 'https://js-ap1.hs-scripts.com/443845246.js';
+    document.head.appendChild(s);
+  }
+
   function loadGA() {
     if (window.clarity) window.clarity('consent', true);
     if (window.__veritasGALoaded) return;
     window.__veritasGALoaded = true;
-    if (isLocal) { window.__veritasGAWouldLoad = true; return; } // never send test traffic from a local preview
+    if (isLocal) { window.__veritasGAWouldLoad = true; window.__veritasHSWouldLoad = true; return; } // never send test traffic from a local preview
+    loadHubSpot();
     window['ga-disable-' + GA_ID] = false;
     window.dataLayer = window.dataLayer || [];
     if (!window.gtag) { window.gtag = function () { window.dataLayer.push(arguments); }; }
@@ -35,7 +49,7 @@
     window['ga-disable-' + GA_ID] = true;
     window.__veritasGALoaded = false;
     if (window.gtag) { window.gtag('consent', 'update', { analytics_storage: 'denied' }); }
-    var names = ['_ga', '_ga_' + GA_ID.replace('G-', ''), '_gid', '_gat', '_clck', '_clsk', 'CLID', 'ANONCHK', 'MR', 'MUID', 'SM'];
+    var names = ['_ga', '_ga_' + GA_ID.replace('G-', ''), '_gid', '_gat', '_clck', '_clsk', 'CLID', 'ANONCHK', 'MR', 'MUID', 'SM', 'hubspotutk', '__hstc', '__hssc', '__hssrc'];
     var host = location.hostname.split('.');
     var domains = [location.hostname, '.' + location.hostname];
     if (host.length > 2) domains.push('.' + host.slice(-2).join('.'));
