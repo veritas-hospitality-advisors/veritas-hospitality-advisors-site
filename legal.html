@@ -199,7 +199,7 @@ footer.vfooter .vfooter-bottom{align-items:center}
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-X7QRDJ87V3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var g='denied';try{var v=JSON.parse(localStorage.getItem('veritas_consent'));if(v&&v.choice==='granted')g='granted';}catch(e){}gtag('consent','default',{analytics_storage:g,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname))window['ga-disable-G-X7QRDJ87V3']=true;gtag('js',new Date());gtag('config','G-X7QRDJ87V3');})();</script>
 <!-- Clarity tracking code for https://veritashospitalityadvisors.in/ -->
-<script type="text/javascript">
+<script>
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -291,7 +291,7 @@ button.toc-toggle > span.toc-arrow{color:#8a9096!important}
       <li><strong>Email content and enquiry details</strong> — when you contact us at vaishakh@veritashospitalityadvisors.in</li>
     </ul>
     <h3>2.2 Data collected automatically</h3>
-    <p>When you visit our website, standard technical data is collected by our hosting provider (Cloudflare) in server logs. If you click &ldquo;Accept all&rdquo; in the cookie banner, Google Analytics also collects data such as your IP address, browser type, device type and the pages you view (see <a href="#cookies">Section 5, Cookies</a>). Before you make a choice, the Google tag may send limited signals that do not use cookies. We use this data in aggregate and do not use it to identify individual users.</p>
+    <p>When you visit our website, standard technical data is collected by our hosting provider (Cloudflare) in server logs. If you click &ldquo;Accept all&rdquo; in the cookie banner, Google Analytics and HubSpot also collect data such as your IP address, browser type, device type and the pages you view (see <a href="#cookies">Section 5, Cookies</a>). Before you make a choice, the Google tag may send limited signals that do not use cookies. We use this data in aggregate and do not use it to identify individual users.</p>
     <h3>2.3 Data we do not collect</h3>
     <p>We do not collect payment details, government identification numbers, or sensitive personal data as defined under the IT Rules 2011, through this website.</p>
   </section>
@@ -303,7 +303,7 @@ button.toc-toggle > span.toc-arrow{color:#8a9096!important}
       <li>To deliver the Owner's Profit Control Playbook to the email address you provided</li>
       <li>To send you Veritas Insights articles when published, if you subscribed</li>
       <li>To respond to enquiries sent to us by email</li>
-      <li>To understand, in aggregate, how the website is used (Google Analytics, only if you accept analytics cookies; see Section 5)</li>
+      <li>To understand, in aggregate, how the website is used (Google Analytics and HubSpot, only if you accept analytics cookies; see Section 5)</li>
     </ul>
     <p>We do not use your personal data for advertising, profiling, automated decision-making, or any purpose beyond direct communication with you and the aggregate website analytics described above.</p>
     <h3>3.1 Legal basis</h3>
@@ -332,11 +332,15 @@ button.toc-toggle > span.toc-arrow{color:#8a9096!important}
   <section class="legal-section" id="cookies">
     <h2>5. Cookies</h2>
     <p>This website uses Google Analytics (GA4), a web analytics service provided by Google, to understand how visitors use the site, for example which pages are viewed and how visitors arrive. Google Analytics is optional. The Google tag is present on every page but starts in a consent-denied state: it sets no analytics cookies unless you click &ldquo;Accept all&rdquo; in the cookie banner, and before you choose it may send only limited signals that do not use cookies. If you accept, it sets analytics cookies in your browser (for example <code>_ga</code> and <code>_ga_</code> cookies) and collects data such as your IP address, browser and device type, and the pages you view. We use this information in aggregate to improve the site and do not use it to identify individual visitors.</p>
-    <p>We may use other analytics tools on this site in the same way. They are optional, they are switched off unless you choose &ldquo;Accept all&rdquo;, and we use them only to understand how the site is used, for example which pages are viewed and how visitors move through them. They may set their own analytics cookies in your browser (for example <code>_clck</code> and <code>_clsk</code>). We use no marketing or advertising cookies.</p>
+    <p>This website also uses HubSpot tracking, provided by HubSpot, Inc., through our own HubSpot account, to understand how visitors use the site and to keep a record of site visits. Like Google Analytics, it is optional: it is not loaded unless you click &ldquo;Accept all&rdquo;, and it sets no cookies before then. If you accept, HubSpot sets the cookies listed below and receives data such as your IP address, browser and device type, and the pages you view. If you later withdraw your choice, those cookies are cleared. HubSpot is not used to show you advertising.</p>
+    <p>We may use other analytics tools on this site in the same way. They are optional, they are switched off unless you choose &ldquo;Accept all&rdquo;, and we use them only to understand how the site is used, for example which pages are viewed and how visitors move through them. They may set their own analytics cookies in your browser (for example <code>_clck</code> and <code>_clsk</code>). We use no advertising cookies.</p>
     <p>Cookies set only if you accept analytics:</p>
     <ul>
       <li><code>_ga</code> &mdash; Google Analytics. Distinguishes visitors so we can produce aggregate statistics. Expires after 2 years.</li>
       <li><code>_ga_X7QRDJ87V3</code> &mdash; Google Analytics 4. Keeps session state. Expires after 2 years.</li>
+      <li><code>hubspotutk</code> and <code>__hstc</code> &mdash; HubSpot. Recognise a returning visitor on this site. Expire after up to 6 months.</li>
+      <li><code>__hssc</code> &mdash; HubSpot. Keeps session state. Expires after 30 minutes.</li>
+      <li><code>__hssrc</code> &mdash; HubSpot. Notes whether the browser was restarted. Expires when you close the browser.</li>
     </ul>
     <p>Your choice itself is saved in your browser's local storage (key <code>veritas_consent</code>); it is not a cookie and is not sent to us or to Google. Advertising-related consent signals (ad storage, ad user data and ad personalisation) are always set to denied.</p>
     <p>We do not use advertising cookies. Our hosting provider (GitHub Pages) may also set technical cookies necessary for site delivery. These are not used for marketing.</p>
