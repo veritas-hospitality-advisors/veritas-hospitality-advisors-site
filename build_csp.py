@@ -13,7 +13,7 @@ no CSP reports on every page (see CLAUDE.md).
 import base64, glob, hashlib, re, sys
 
 HEADER_NAME = "Content-Security-Policy"
-SKIP = ("reports/", "research_notes/", ".claude/")
+SKIP = ("reports/", "research_notes/", ".claude/", "_deploy-clean/", "CLIENT HANDOVER - NAVY/", "audits/", "local-private/")
 
 HOSTS = {
     "script-src": [

@@ -4,176 +4,182 @@
   <!-- Core pages -->
   <url>
     <loc>https://veritashospitalityadvisors.in/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/founder.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/about</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/clients.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/contact</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://veritashospitalityadvisors.in/founder</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://veritashospitalityadvisors.in/clients</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/diagnostic.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/diagnostic</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <url>
-    <loc>https://veritashospitalityadvisors.in/legal.html</loc>
-    <lastmod>2026-10-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
 
   <url>
-    <loc>https://veritashospitalityadvisors.in/vaishakh-resume.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <loc>https://veritashospitalityadvisors.in/vaishakh-resume</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://veritashospitalityadvisors.in/faq.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/faq</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Service pages -->
   <url>
-    <loc>https://veritashospitalityadvisors.in/commercial-performance.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/commercial-performance</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/operational-governance.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/operational-governance</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/owner-reporting.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/owner-reporting</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <!-- Tools -->
   <url>
-    <loc>https://veritashospitalityadvisors.in/health-check.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/health-check</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Perspectives articles -->
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/vaishakh-interview.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/vaishakh-interview</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/general-manager-interview-hospitality.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/general-manager-interview-hospitality</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/sustainability-hotel-india.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/sustainability-hotel-india</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/ota-cost.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/ota-cost</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/revpar.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/revpar</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/owner-report.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/owner-report</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/distribution.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/distribution</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/pricing.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/pricing</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/market-reality.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/market-reality</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/competition.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/competition</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/demand.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/demand</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/events.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/events</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/infrastructure.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/infrastructure</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/pilgrimage.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/pilgrimage</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/pipeline.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/pipeline</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://veritashospitalityadvisors.in/insights/source-markets.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <loc>https://veritashospitalityadvisors.in/insights/source-markets</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>

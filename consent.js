@@ -101,7 +101,7 @@
     d.setAttribute('aria-label', 'Cookie choice');
     d.innerHTML =
       '<div class="vc-inner"><p>We use cookies only for analytics, to understand how this website is used. They are optional, and we do not use advertising cookies. ' +
-      'You can change your choice at any time. <a href="/legal.html#cookies">Privacy Policy</a></p>' +
+      'You can change your choice at any time. <a href="/legal#cookies">Privacy Policy</a></p>' +
       '<div class="vc-btns"><button type="button" class="vc-decline">Essential only</button><button type="button" class="vc-accept">Accept all</button></div></div>';
     document.body.appendChild(d);
     d.querySelector('.vc-accept').addEventListener('click', function () { choose('granted'); });
