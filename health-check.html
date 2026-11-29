@@ -1131,10 +1131,19 @@ function fmtPct(n) { return n.toFixed(1) + '%'; }
 
 // ── Main calculation ──────────────────────────────────────────────────────
 function runCheck() {
-  const rooms    = parseInt(document.getElementById('rooms').value) || 32;
-  const occ      = parseFloat(document.getElementById('occ').value) || 65;
-  const adr      = parseFloat(document.getElementById('adr').value) || 4500;
-  const otaShare = parseFloat(document.getElementById('ota-share').value) || 50;
+  // read a number field: blank falls back to the default, anything typed is kept (0 included) and held inside its range
+  function num(id, def, min, max) {
+    const el = document.getElementById(id);
+    let v = parseFloat(el.value);
+    if (isNaN(v)) v = def;
+    v = Math.min(max, Math.max(min, v));
+    el.value = v;
+    return v;
+  }
+  const rooms    = Math.round(num('rooms', 32, 1, 500));
+  const occ      = num('occ', 65, 1, 100);
+  const adr      = num('adr', 4500, 500, 100000);
+  const otaShare = num('ota-share', 50, 0, 100);
   const category = document.getElementById('category').value;
   const location = document.getElementById('location').value;
   const channels = [...document.querySelectorAll('input[name="channel"]:checked')].map(el => el.value);
@@ -1199,8 +1208,12 @@ function runCheck() {
   // OTA breakdown
   const otaEl = document.getElementById('ota-lines');
   const otaChannelsList = channels.filter(c => !['direct','corporate'].includes(c));
-  if (otaChannelsList.length === 0 || otaShare === 0) {
-    document.getElementById('ota-section').style.display = 'none';
+  const otaSection = document.getElementById('ota-section');
+  otaSection.style.display = '';
+  if (otaShare === 0) {
+    otaSection.style.display = 'none';
+  } else if (otaChannelsList.length === 0) {
+    otaEl.innerHTML = `<div style="font-size:13px;color:var(--fg-3)">You entered an OTA share of ${otaShare}% but did not tick an OTA, travel agent or Google channel, so no commission could be estimated. Go back and tick the channels you use.</div>`;
   } else {
     let html = '';
     otaChannelsList.forEach(ch => {
