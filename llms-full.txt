@@ -208,6 +208,8 @@ NRevPAR (Net Revenue Per Available Room) is RevPAR after deducting the cost of d
 - [Hotel Performance Diagnostic](https://veritashospitalityadvisors.in/diagnostic): 15-question owner self-assessment
 - [Founder resume](https://veritashospitalityadvisors.in/vaishakh-resume) and [PDF](https://veritashospitalityadvisors.in/vaishakh-resume.pdf)
 - [Owner's Profit Control Playbook (PDF)](https://veritashospitalityadvisors.in/owner-playbook.pdf)
+- [About Veritas](https://veritashospitalityadvisors.in/about): who the firm is, where it works, what it does and does not do, and how an engagement runs
+- [Contact](https://veritashospitalityadvisors.in/contact): phone, email, booking link for a complimentary 30-minute session, reply time
 - [Privacy & Terms](https://veritashospitalityadvisors.in/legal)
 
 ## Hotel owner FAQ (100 questions)
