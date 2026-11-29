@@ -464,7 +464,7 @@ body > div:nth-child(3) > div:nth-child(1) > div:nth-child(2) > ul:nth-child(5) 
       <ul class="dtool-list">
         <li>Your score across reporting, commercial performance, governance, and owner position</li>
         <li>Where your oversight has gaps and what they cost you</li>
-        <li>Specific questions to raise with your management team</li>
+        <li>Which of the four areas to raise first with your management team</li>
       </ul>
       <a class="dtool-cta" href="#diagnostic" data-on-click="openDiagTool" data-pass-event>Start Diagnostic &rarr;</a>
     </div>
@@ -476,9 +476,9 @@ body > div:nth-child(3) > div:nth-child(1) > div:nth-child(2) > ul:nth-child(5) 
       </div>
       <h2 class="dtool-title">Profit Health Check</h2>
       <p class="dtool-hook">What is your hotel leaving on the table?</p>
-      <p class="dtool-desc">Enter three numbers -- rooms, occupancy, and average daily rate. Receive an instant estimate based on your own figures.</p>
+      <p class="dtool-desc">Enter your hotel's basics -- rooms, occupancy, average daily rate and booking channels. Receive an instant estimate based on your own figures.</p>
       <ul class="dtool-list">
-        <li>Revenue yield against your theoretical maximum</li>
+        <li>Estimated revenue yield after OTA costs</li>
         <li>Your OTA commission cost in rupees</li>
         <li>Three specific profit gaps worth investigating</li>
       </ul>
@@ -902,7 +902,7 @@ function calcResults() {
 
   let interpretation = '';
   if(overallPct >= 75) {
-    interpretation = '<p>Your hotel has strong oversight fundamentals in place. The areas marked moderate are worth a closer look — even a 10 % improvement in one dimension can materially affect your bottom line. Use the questions below as a starting point in your next management review.</p>';
+    interpretation = '<p>Your hotel has strong oversight fundamentals in place. The areas marked moderate are worth a closer look — even a 10 % improvement in one dimension can materially affect your bottom line. Use these scores as a starting point in your next management review.</p>';
   } else if(overallPct >= 50) {
     interpretation = '<p>Your oversight has a workable foundation but carries identifiable gaps. The dimensions flagged for attention are where margin leakage is most likely occurring. A structured review of those areas is likely to surface concrete opportunities — and specific questions to ask your management team.</p>';
   } else {

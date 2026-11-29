@@ -921,7 +921,7 @@ div.input-wrap > span.prefix{color:#6a737c!important}
         <div class="m-sub">Net room contribution</div>
       </div>
       <div class="metric-tile">
-        <div class="m-label">Effective RevPAR</div>
+        <div class="m-label">RevPAR (gross)</div>
         <div class="m-value" id="r-revpar">—</div>
         <div class="m-sub">Per available room per night</div>
       </div>
@@ -1060,7 +1060,7 @@ function buildGaps(inputs, metrics) {
   if (inputs.adr > 7000 && inputs.adr < 8500 && inputs.category === 'midscale') {
     allGaps.push({
       heading: 'Your rate sits near the GST threshold',
-      text: 'Room tariffs above ₹7,500 attract 18% GST with ITC available; at or below ₹7,500 attract 5–12% with no ITC. Rates near this boundary can affect your net pricing strategy depending on your guest mix (business vs leisure).',
+      text: 'Since 22 September 2025, room tariffs above ₹7,500 attract 18% GST with ITC available; tariffs up to ₹7,500 attract 5% with no ITC. Rates near this boundary can affect your net pricing strategy depending on your guest mix (business vs leisure).',
       action: 'Ask your accountant whether your tariff structure and ITC position have been reviewed since the current GST slab structure came into effect.',
       priority: 1,
     });
