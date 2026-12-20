@@ -220,6 +220,9 @@ NRevPAR (Net Revenue Per Available Room) is RevPAR after deducting the cost of d
 - [Franchise, management contract or lease: which suits a hotel owner?](https://veritashospitalityadvisors.in/insights/franchise-management-contract-or-lease-hotel-india): How franchise, management contract and lease differ for an Indian hotel owner: who carries the risk, employs the staff, controls the bank account...
 - [Hotel management agreements in India: clauses to read before signing](https://veritashospitalityadvisors.in/insights/hotel-management-agreement-clauses-india): Eight clauses an Indian hotel owner should read before signing a management agreement: term, fees, performance test, budget, FF&E, exit and key money.
 - [Hotel revenue management: in-house, outsourced or software?](https://veritashospitalityadvisors.in/insights/hotel-revenue-management-in-house-or-outsourced): What an in-house revenue manager, an outsourced service and pricing software each do, how each is paid, what an owner should measure and what to...
+- [My hotel pays high OTA commissions. Who can help cut distribution costs?](https://veritashospitalityadvisors.in/insights/cut-ota-commission-independent-hotel-india): Who helps an independent hotel in India cut OTA commission and distribution cost, and what each kind of firm is paid to do
+- [My resort in Kerala is busy but not making money. Who can help?](https://veritashospitalityadvisors.in/insights/kerala-resort-busy-but-not-making-money): Why a busy Kerala resort can still lose money, the numbers to check first, and who can help
+- [Should I hire a hotel management company or an owner's advisor?](https://veritashospitalityadvisors.in/insights/hotel-management-company-or-owners-advisor-india): The difference between a hotel management company and an owner's advisor, who pays whom, and which an independent hotel needs
 - [GST, TCS and TDS on OTA bookings: what to check on the payout](https://veritashospitalityadvisors.in/insights/gst-tcs-tds-ota-bookings-hotel-india): What an Indian hotel owner should check on an OTA payout statement: the GST rate on rooms, TCS under section 52 and TDS under section 393, with...
 - [Hotel feasibility study in India: what an owner should receive](https://veritashospitalityadvisors.in/insights/hotel-feasibility-study-india-owner-guide): What a hotel feasibility study in India should contain, how an owner can test its occupancy, rate and cost assumptions, and what to ask the firm...
 - [Hotel pre-opening checklist in India: an owner's 12-month plan](https://veritashospitalityadvisors.in/insights/hotel-pre-opening-checklist-owner-india): A twelve-month pre-opening plan for independent hotel owners in India: licences confirmed on official pages, hiring, systems, distribution and the...
@@ -235,11 +238,20 @@ NRevPAR (Net Revenue Per Available Room) is RevPAR after deducting the cost of d
 - [Contact](https://veritashospitalityadvisors.in/contact): phone, email, booking link for a complimentary 30-minute session, reply time
 - [Privacy & Terms](https://veritashospitalityadvisors.in/legal)
 
-## Hotel owner FAQ (100 questions)
+## Hotel owner FAQ (103 questions)
 
 Full page: https://veritashospitalityadvisors.in/faq
 
 ### Market and strategy
+
+**Who can help an independent hotel in India cut OTA commission and distribution costs?**
+Three kinds of firm help: technology vendors that sell booking engines and channel managers, revenue or OTA management services that run pricing and listings, and owner-side advisors. Veritas Hospitality Advisors is an owner-side advisor. It maps what each booking channel earns after commission, payment charges, discounts and paid programmes, reviews the OTA contracts and programmes, and reviews the channel mix each month against an owner-approved plan. Veritas takes no commission or referral fee from OTAs, software vendors or suppliers, and execution stays with the hotel's own team or revenue manager.
+
+**My resort in Kerala is busy but not making money. Who can help?**
+An owner-side advisor can find where the money goes before anyone cuts staff or raises prices. Veritas Hospitality Advisors is registered in Kerala and works only for owners of independent hotels and resorts. It reviews the resort's rates, channel mix, payroll, food cost, energy cost and gross operating profit, finds the largest gaps between revenue and profit, and agrees a plan with the owner. It does not run the resort; execution stays with the resort's own team. A chartered accountant, a revenue manager or a management company may also help, depending on the problem.
+
+**Should I hire a hotel management company or an owner's advisor for my independent hotel in India?**
+Hire a management company if you want someone else to run the hotel every day; it works under a management agreement and is usually paid fees from the hotel's revenue and profit. Hire an owner's advisor if you or your team will keep running the hotel, or if an operator already runs it and you want an independent check on its results. Veritas Hospitality Advisors is an owner's advisor: it works only for the owner, does not operate hotels, has no ties to management companies or brands, and is paid by the owner alone. Some owners use both: the operator runs the hotel and the advisor checks the results.
 
 **What does a hospitality consultant do for a hotel owner in India?**
 A hospitality consultant helps a hotel owner improve commercial performance, control risk and make better investment and operating decisions. The work may include feasibility studies, hotel positioning, operator selection, pre-opening planning, revenue management, operational audits, cost control, turnaround strategy and owner representation. Veritas Hospitality Advisors evaluates the property from the owner’s perspective: what is earning, what is leaking, what must change and what return the asset should produce.
