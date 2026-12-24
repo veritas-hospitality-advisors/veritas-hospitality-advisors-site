@@ -120,4 +120,54 @@
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
+
+  /* Conversion events (added 24 Dec 2026). Sends a Google Analytics event when an enquiry, playbook request or
+     diagnostic actually reaches FormSubmit, and when a visitor clicks to book a call, email or phone.
+     Events follow the consent state above: full detail after "Accept all", cookieless pings otherwise.
+     Key events in GA4: generate_lead, playbook_request, diagnostic_submit, book_call_click. */
+  function track(name, params) {
+    if (isLocal) { (window.__veritasEvents = window.__veritasEvents || []).push([name, params]); return; }
+    try {
+      window.dataLayer = window.dataLayer || [];
+      if (!window.gtag) { window.gtag = function () { window.dataLayer.push(arguments); }; }
+      window.gtag('event', name, params || {});
+    } catch (e) {}
+    try { if (window.clarity) window.clarity('event', name); } catch (e) {}
+  }
+
+  function formKind(body) {
+    var s = '';
+    try { var o = JSON.parse(body); s = (o._subject || '') + ' ' + (o.Source || ''); } catch (e) { s = String(body || ''); }
+    if (/playbook/i.test(s)) return 'playbook_request';
+    if (/diagnostic/i.test(s)) return 'diagnostic_submit';
+    return 'generate_lead';
+  }
+
+  if (window.fetch && !window.__veritasFetchWrapped) {
+    window.__veritasFetchWrapped = true;
+    var origFetch = window.fetch;
+    window.fetch = function (input, opts) {
+      var url = typeof input === 'string' ? input : (input && input.url) || '';
+      var p = origFetch.apply(this, arguments);
+      if (/formsubmit\.co\/ajax\//.test(url)) {
+        var kind = formKind(opts && opts.body);
+        p.then(function (r) {
+          if (!r.ok) return;
+          r.clone().json().then(function (j) {
+            if (String(j && j.success) === 'true') track(kind, { form: kind, page: location.pathname });
+          }, function () {});
+        }, function () {});
+      }
+      return p;
+    };
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (/cal\.com\//i.test(href)) track('book_call_click', { link_url: href, page: location.pathname });
+    else if (/^mailto:/i.test(href)) track('email_click', { page: location.pathname });
+    else if (/^tel:/i.test(href)) track('phone_click', { page: location.pathname });
+  }, true);
 })();

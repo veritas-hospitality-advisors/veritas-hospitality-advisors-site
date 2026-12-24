@@ -694,8 +694,8 @@ footer{background:var(--ink);padding:60px 40px 40px}
 .contact-form{display:flex;flex-direction:column;gap:16px}
 .cf-field{display:flex;flex-direction:column;gap:6px}
 .cf-field label{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--slate)}
-.cf-field input,.cf-field textarea{font-family:"Public Sans",sans-serif;font-size:.88rem;padding:12px 14px;border:1px solid rgba(13,27,42,.18);background:#fff;color:var(--ink);outline:none;transition:border-color .15s;border-radius:0}
-.cf-field input:focus,.cf-field textarea:focus{border-color:var(--gold)}
+.cf-field input,.cf-field textarea,.cf-field select{font-family:"Public Sans",sans-serif;font-size:.88rem;padding:12px 14px;border:1px solid rgba(13,27,42,.18);background:#fff;color:var(--ink);outline:none;transition:border-color .15s;border-radius:0}
+.cf-field input:focus,.cf-field textarea:focus,.cf-field select:focus{border-color:var(--gold)}
 .cf-submit{background:var(--ink);color:var(--cream);font-family:"Public Sans",sans-serif;font-size:.85rem;font-weight:600;padding:14px 32px;border:none;cursor:pointer;letter-spacing:.03em;transition:background .2s;text-align:left;align-self:flex-start}
 .cf-submit:hover{background:var(--slate)}
 .cf-note{font-size:.7rem;color:var(--slate);margin-top:4px}
@@ -791,7 +791,7 @@ picture{display:contents}picture>source{display:none}
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "z2h8l5bixi");
 </script>
-<script defer src="/consent.js?v=20261129"></script>
+<script defer src="/consent.js?v=20261224"></script>
 <style id="a11y-contrast">/* contrast fixes from a measured audit, 23 Oct 2026: gold text #b79051 on dark and #845d1e on light (4.9:1 or better), muted text raised to 4.5:1 */
 a.btn-primary{color:#b79051!important}
 div.reality-text > p.section-label{color:#7e858c!important}
@@ -1261,6 +1261,18 @@ ol.why-pillars{margin-top:0}
             <label for="cf-message">What would you like to discuss?</label>
             <textarea id="cf-message" toolparamdescription="Your situation or question about your hotel, in a few sentences" name="message" rows="4" placeholder="Briefly describe your situation or the question you would like to explore." style="resize:vertical"></textarea>
           </div>
+          <div class="cf-field">
+            <label for="cf-heard">How did you hear about Veritas? (optional)</label>
+            <select id="cf-heard" name="heard" toolparamdescription="How you found Veritas (optional)">
+              <option value="">Choose one</option>
+              <option>ChatGPT or another AI assistant</option>
+              <option>Google or another search engine</option>
+              <option>LinkedIn</option>
+              <option>Recommendation from someone</option>
+              <option>Event or article</option>
+              <option>Other</option>
+            </select>
+          </div>
           <div class="consent-block">
             <label class="consent-check">
               <input type="checkbox" name="vaishakh_contact" value="yes" toolparamdescription="I'd like Vaishakh to contact me to discuss my hotel (optional)">
@@ -1321,7 +1333,7 @@ ol.why-pillars{margin-top:0}
   </div>
 </footer>
 
-<script defer src="/home.js?v=20261129"></script>
+<script defer src="/home.js?v=20261224"></script>
 <script>document.addEventListener("DOMContentLoaded",function(){var b=document.querySelector(".nav-toggle");if(!b)return;var n=b.closest("nav");b.addEventListener("click",function(){var o=n.classList.toggle("nav-open");b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu")});n.querySelectorAll(".nav-links a").forEach(function(a){a.addEventListener("click",function(){n.classList.remove("nav-open");b.setAttribute("aria-expanded","false");b.setAttribute("aria-label","Open menu")})})});</script>
 <script>(function(){function w(ev,attr){document.querySelectorAll('['+attr+']').forEach(function(el){el.addEventListener(ev,function(e){var f=window[el.getAttribute(attr)];if(typeof f!=='function')return;var a=el.getAttribute('data-arg');if(el.hasAttribute('data-pass-event'))f(e);else if(a!==null)f(JSON.parse(a));else f();});});}w('click','data-on-click');w('submit','data-on-submit');})();</script>
 <script>(function(){try{var mc=navigator.modelContext;if(!mc||!mc.registerTool)return;mc.registerTool({name:"openOwnerDiagnostic",description:"Open the free Veritas Owner Diagnostic: 15 questions on owner reporting, commercial performance and operational governance for an independent hotel in India.",inputSchema:{type:"object",properties:{}},execute:function(){location.href="/diagnostic";return Promise.resolve({content:[{type:"text",text:"Opened the Owner Diagnostic."}]});}});}catch(e){}})();</script>

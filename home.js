@@ -197,19 +197,34 @@ function submitContact(e){
   var email=document.getElementById('cf-email').value.trim();
   var hotel=document.getElementById('cf-hotel').value.trim();
   var message=document.getElementById('cf-message').value.trim();
+  var heardEl=document.getElementById('cf-heard');
+  var heard=heardEl?heardEl.value:'';
+  var f=e.target;
+  var wantsContact=f.querySelector('[name="vaishakh_contact"]');
+  var marketing=f.querySelector('[name="marketing_consent"]');
   if(!name||!email)return;
-  var btn=e.target.querySelector('.cf-submit');
+  var btn=f.querySelector('.cf-submit');
+  var label=btn.textContent;
   btn.textContent='Sending...';
   btn.disabled=true;
   fetch('https://formsubmit.co/ajax/vaishakh@veritashospitalityadvisors.com',{
     method:'POST',
     headers:{'Content-Type':'application/json','Accept':'application/json'},
-    body:JSON.stringify({name:name,email:email,hotel:hotel||'',message:message||'',_subject:'Website enquiry — '+name,_captcha:'false'})
-  }).then(function(){
-    document.getElementById('contactFormWrap').style.display='none';
-    document.getElementById('contactSuccess').style.display='block';
-  }).catch(function(){
-    document.getElementById('contactFormWrap').style.display='none';
-    document.getElementById('contactSuccess').style.display='block';
+    body:JSON.stringify({name:name,email:email,hotel:hotel||'',message:message||'',heard_about_us:heard||'(not given)',
+      contact_requested:(wantsContact&&wantsContact.checked)?'yes':'no',marketing_consent:(marketing&&marketing.checked)?'yes':'no',
+      _subject:'Website enquiry — '+name,_captcha:'false'})
+  }).then(function(r){
+    return r.json().then(function(j){return r.ok&&String(j.success)==='true';},function(){return false;});
+  },function(){return false;}).then(function(ok){
+    if(ok){
+      document.getElementById('contactFormWrap').style.display='none';
+      document.getElementById('contactSuccess').style.display='block';
+    } else {
+      btn.disabled=false;
+      btn.textContent=label;
+      var n=f.querySelector('.cf-error');
+      if(!n){n=document.createElement('p');n.className='cf-error';n.setAttribute('role','alert');n.style.cssText='color:#c0392b;margin-top:10px';btn.insertAdjacentElement('afterend',n);}
+      n.innerHTML='Sorry, that did not send. Please email <a href="mailto:vaishakh@veritashospitalityadvisors.in">vaishakh@veritashospitalityadvisors.in</a> and it will reach Vaishakh directly.';
+    }
   });
 }
