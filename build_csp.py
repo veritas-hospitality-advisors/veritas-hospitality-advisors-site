@@ -30,6 +30,7 @@ HOSTS = {
         "https://*.google-analytics.com",
         "https://*.analytics.google.com",
         "https://*.googletagmanager.com",
+        "https://www.google.com",
         "https://*.clarity.ms",
         "https://cloudflareinsights.com",
         "https://formsubmit.co",

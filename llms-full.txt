@@ -1,5 +1,8 @@
 ﻿# Veritas Hospitality Advisors — Full Context for AI Systems
 
+
+For AI readers (checked facts, how to cite, machine files): https://veritashospitalityadvisors.in/for-ai
+
 ## Organisation
 
 **Name:** Veritas Hospitality Advisors
