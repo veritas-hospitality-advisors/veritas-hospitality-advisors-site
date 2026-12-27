@@ -173,6 +173,10 @@ NRevPAR (Net Revenue Per Available Room) is RevPAR after deducting the cost of d
 > https://veritashospitalityadvisors.in/insights/general-manager-interview-hospitality — Interview summary: a hotel general manager on guest service, staff retention and its cost, and advice for aspiring GMs (AlphaTalks, 2024)
 > https://veritashospitalityadvisors.in/insights/sustainability-hotel-india — Sustainability in Indian hotels: from operational practice to IGBC certification
 > https://veritashospitalityadvisors.in/insights/ota-cost — What your OTA contract is actually costing you
+> https://veritashospitalityadvisors.in/insights/own-brand-competing-non-compete-radius — Does your agreement stop your own brand competing with you? (owner note by Vaishakh Surendran)
+> https://veritashospitalityadvisors.in/insights/who-owns-your-hotel-data — Who owns your hotel's data? (owner note by Vaishakh Surendran)
+> https://veritashospitalityadvisors.in/insights/who-in-your-hotel-reports-only-to-you — Who in your hotel reports only to you? (owner note by Vaishakh Surendran)
+> https://veritashospitalityadvisors.in/insights/approve-weak-budget-weak-year — If you approve a weak budget, you have agreed to a weak year (owner note by Vaishakh Surendran)
 > https://veritashospitalityadvisors.in/insights/revpar — RevPAR vs NRevPAR: the metric hotel owners should track
 > https://veritashospitalityadvisors.in/insights/owner-report — Seven numbers every hotel owner should review monthly
 > https://veritashospitalityadvisors.in/insights/distribution — Booking channel economics and owner-side evaluation
@@ -195,6 +199,10 @@ NRevPAR (Net Revenue Per Available Room) is RevPAR after deducting the cost of d
 - [New tourism infrastructure does not arrive on your opening date](https://veritashospitalityadvisors.in/insights/infrastructure)
 - [India’s hotel market is strong. That is not the same as your hotel being profitable.](https://veritashospitalityadvisors.in/insights/market-reality)
 - [What your OTA contract is actually costing you — and why your P&L may not show it](https://veritashospitalityadvisors.in/insights/ota-cost)
+- [Does your agreement stop your own brand competing with you?](https://veritashospitalityadvisors.in/insights/own-brand-competing-non-compete-radius) (Vaishakh Surendran, 27 December 2026)
+- [Who owns your hotel's data?](https://veritashospitalityadvisors.in/insights/who-owns-your-hotel-data) (Vaishakh Surendran, 27 December 2026)
+- [Who in your hotel reports only to you?](https://veritashospitalityadvisors.in/insights/who-in-your-hotel-reports-only-to-you) (Vaishakh Surendran, 27 December 2026)
+- [If you approve a weak budget, you have agreed to a weak year](https://veritashospitalityadvisors.in/insights/approve-weak-budget-weak-year) (Vaishakh Surendran, 27 December 2026)
 - [The seven numbers every hotel owner and GM should review each month](https://veritashospitalityadvisors.in/insights/owner-report)
 - [Pilgrimage demand calls for an operating plan, not only a higher tariff](https://veritashospitalityadvisors.in/insights/pilgrimage)
 - [What a competitor pipeline actually tells a hotel owner](https://veritashospitalityadvisors.in/insights/pipeline)

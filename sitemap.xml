@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://veritashospitalityadvisors.in/insights</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -338,4 +338,28 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://veritashospitalityadvisors.in/insights/own-brand-competing-non-compete-radius</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://veritashospitalityadvisors.in/insights/who-owns-your-hotel-data</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://veritashospitalityadvisors.in/insights/who-in-your-hotel-reports-only-to-you</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://veritashospitalityadvisors.in/insights/approve-weak-budget-weak-year</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
